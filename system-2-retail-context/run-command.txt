@@ -3,7 +3,7 @@ Command: python -m retail_context.run --all
 
 key set: True (voc- via https://claude.vocareum.com)
 ---
-run_id: 20260820-114154  (writing to runs\20260820-114154)
+
 
 [1/3] loading transcript + computing baseline token count
       baseline transcript tokens: 38708
