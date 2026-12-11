@@ -1,6 +1,6 @@
 System 1 — Build a Claims Intake Agent with a stop_reason-Driven Loop/exercises/03-dynamic-decomposition/solution
 Command: pytest tests/ -vv   (venv: C:\Users\<user>\venvs\hx1, Python 3.12.10; -vv overrides the project's 'addopts = -ra -q')
-Date: 2026-08-20T18:47:59Z
+
 ---
 ============================= test session starts =============================
 platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\<user>\venvs\hx1\Scripts\python.exe
