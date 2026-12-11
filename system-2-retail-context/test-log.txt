@@ -1,7 +1,7 @@
 System 2 — Engineer a Long-Conversation Context Strategy for a Retail Support Copilot/04-assemble-and-locate/solution
 Command: pytest tests/ -vv   (venv: C:\Users\<user>\venvs\hx2, Python 3.12.10; -vv overrides the project's 'addopts = -ra -q')
 Note: run AFTER python -m retail_context.run --all (run 20260820-114154), so the two run-artifact tests are no longer skipped.
-Date: 2026-08-20T18:47:59Z
+
 ---
 ============================= test session starts =============================
 platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\<user>\venvs\hx2\Scripts\python.exe
