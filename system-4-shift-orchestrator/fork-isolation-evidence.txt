@@ -1,5 +1,5 @@
 System 4 — fork-path demonstration (two competing hypotheses, isolated scratchpads)
-Date: 2026-08-20T18:23:51Z
+
 Uses shift_monitor/fork.py: fork_for_hypothesis() + Scratchpad; no solution code edited.
 ---
 main scratchpad lines before forks: 2
