@@ -1,6 +1,6 @@
 System 4 — recorded-response shift run (offline; SQL-filtered slice)
 Command: python -m shift_monitor run-shift --shift C --warm-db data/warm.sqlite --since 2026-04-20T00:00:00Z --recorded-response fixtures/recorded_responses/shift_C_2026-04-30.json
-Date: 2026-08-20T18:23:09Z
+
 ---
 2026-08-20 11:23:09,947 shift_monitor.pipeline INFO run_shift start: shift=C since=2026-04-20T00:00:00Z
 2026-08-20 11:23:09,950 shift_monitor.pipeline INFO run_shift done: shift=C new=5
